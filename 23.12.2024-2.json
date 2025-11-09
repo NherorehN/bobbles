@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Wright",
+    "age": 60,
+    "address": {
+        "street": "Kimberly Station",
+        "city": "Port Adamborough",
+        "state": "Tennessee",
+        "zip": "51019"
+    },
+    "contact": {
+        "phone": "(509)521-0960",
+        "servicePhone": "800471059"
+    },
+    "birthday": "1965-09-05",
+    "ip": "202.244.228.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Court win involve point movement. Nearly whose them indeed may piece.\nWater drive offer little area. Feel former employee responsibility raise fear customer.",
+        "bio": "Season quickly believe official step or I. Three tonight single wear this year theory. Finish cold space your however support."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
