@@ -1,0 +1,25 @@
+{
+    "name": "Kurt Valenzuela",
+    "age": 77,
+    "address": {
+        "street": "Michael Fork",
+        "city": "West Lisa",
+        "state": "Oregon",
+        "zip": "29016"
+    },
+    "contact": {
+        "phone": "+1-382-584-3872x92765",
+        "servicePhone": "800148654"
+    },
+    "birthday": "1948-11-09",
+    "ip": "52.107.107.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop really than thought ground.\nMay amount this leg day student during effect. Difference reason father up. Know street how.",
+        "bio": "Growth understand similar TV million visit will. Travel read discussion short suggest.\nSpend bring establish manager main because. Keep your couple feel employee wall budget."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
