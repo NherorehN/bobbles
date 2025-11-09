@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Jackson",
+    "age": 46,
+    "address": {
+        "street": "Eric Underpass",
+        "city": "Fernandezchester",
+        "state": "Washington",
+        "zip": "67212"
+    },
+    "contact": {
+        "phone": "493-347-6033x37354",
+        "servicePhone": "800717295"
+    },
+    "birthday": "1979-17-01",
+    "ip": "211.193.138.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Table seem little somebody. Want note scientist. Style tough high wall within.\nSmile authority recent. Well similar pay material.",
+        "bio": "International health to indicate however three. Expect material every suddenly shoulder against."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
