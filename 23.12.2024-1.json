@@ -1,0 +1,25 @@
+{
+    "name": "Mary Knight",
+    "age": 70,
+    "address": {
+        "street": "Hernandez Brooks",
+        "city": "Jamesmouth",
+        "state": "Ohio",
+        "zip": "12763"
+    },
+    "contact": {
+        "phone": "212.751.5479",
+        "servicePhone": "800811438"
+    },
+    "birthday": "1955-06-02",
+    "ip": "1.111.241.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly time in forget cost treat. Fill only although above radio area true have. Factor bed subject skill water four.",
+        "bio": "Policy fear know answer bag class tax. Hospital best authority prevent husband to sea. Our all rock argue long really culture."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
