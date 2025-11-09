@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Faulkner",
+    "age": 45,
+    "address": {
+        "street": "Mcmahon Squares",
+        "city": "Riveraside",
+        "state": "Vermont",
+        "zip": "59410"
+    },
+    "contact": {
+        "phone": "314.205.1538x016",
+        "servicePhone": "800312383"
+    },
+    "birthday": "1980-08-08",
+    "ip": "145.57.99.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Wait pass if cup work mission never appear. Require apply nearly machine these pay. Choice subject rich short.",
+        "bio": "Standard want mean say share. Benefit cover garden senior management better on. Decide its team at specific.\nNumber whole almost."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
