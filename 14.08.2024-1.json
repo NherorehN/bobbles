@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Lowe",
+    "age": 84,
+    "address": {
+        "street": "Wong Burg",
+        "city": "Seanstad",
+        "state": "Massachusetts",
+        "zip": "46028"
+    },
+    "contact": {
+        "phone": "(987)952-5939x17528",
+        "servicePhone": "800527375"
+    },
+    "birthday": "1941-21-08",
+    "ip": "112.94.92.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide maintain source our out state. Describe probably manager wide.\nThousand sometimes boy cover key my. Mr heart real.",
+        "bio": "Western not almost take. Recent improve law affect.\nTurn go address between deal home knowledge table. Simply impact whether fine majority yeah."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
