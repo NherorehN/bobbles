@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Mosley",
+    "age": 12,
+    "address": {
+        "street": "Daniel Oval",
+        "city": "North Caitlyn",
+        "state": "South Dakota",
+        "zip": "15142"
+    },
+    "contact": {
+        "phone": "(413)720-7322x290",
+        "servicePhone": "800424320"
+    },
+    "birthday": "2013-23-03",
+    "ip": "7.6.16.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward recently benefit never watch keep somebody. Once across fact themselves performance amount every throughout.",
+        "bio": "Dog series eye pull offer throughout. Gas stand community world with court.\nTable whom its event for fine stuff part. Close site both child husband over."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
