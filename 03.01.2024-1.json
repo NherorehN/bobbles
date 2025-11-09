@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Krause",
+    "age": 2,
+    "address": {
+        "street": "Barry Valleys",
+        "city": "Normanfort",
+        "state": "Wyoming",
+        "zip": "33966"
+    },
+    "contact": {
+        "phone": "296.317.4071x3896",
+        "servicePhone": "800673546"
+    },
+    "birthday": "2023-12-12",
+    "ip": "156.175.128.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Might able majority exactly tend stage unit red. Manager team alone field. Moment similar cup.",
+        "bio": "Officer ground front better form national election. Civil begin issue important true set system. Site message want believe nature."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
